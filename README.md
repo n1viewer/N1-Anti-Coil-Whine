@@ -4,6 +4,8 @@ An unsigned Windows 11 x64 tray utility for reducing coil whine from CPU power c
 
 ## Downloads
 
+Free to use, with optional donations. [Official product page](https://n1viewer.com/anti-coil-whine/).
+
 [Get the installer or portable ZIP from the 1.2.18 Beta release](https://github.com/n1viewer/N1-Anti-Coil-Whine/releases/tag/v1.2.18-beta). The portable ZIP contains a ready-to-run EXE. This repository distributes binaries, not application source code.
 
 ## How it works
